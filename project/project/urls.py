@@ -18,9 +18,11 @@ from django.contrib import admin
 from django.urls import path
 from user_app.views import render_main
 from home_app.views import render_home
+from questions.views import render_questions
 
 urlpatterns = [
     path('', render_main),
     path('home/', render_home),
+    path('questions/', render_questions),
     path('admin/', admin.site.urls),
 ]
