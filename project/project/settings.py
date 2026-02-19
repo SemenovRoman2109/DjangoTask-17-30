@@ -37,7 +37,8 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     "user_app",
-    "home_app"
+    "home_app",
+    "Yaroslav_app"
 
 ]
 
