@@ -18,9 +18,11 @@ from django.contrib import admin
 from django.urls import path
 from user_app.views import render_main
 from home_app.views import render_home
+from home_Illia_app.views import render_Illia_home
 
 urlpatterns = [
     path('', render_main),
     path('home/', render_home),
+    path('home_Illia/', render_Illia_home),
     path('admin/', admin.site.urls),
 ]
