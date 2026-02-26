@@ -1,0 +1,17 @@
+h2 {
+    display: flex;
+    justify-content: center;
+}
+
+body {
+    background-color: darkolivegreen;
+}
+
+img {
+    position: absolute;
+    top: 1659;
+    left: 358;
+    transform: rotate(67deg);
+
+    opacity: 0.3;
+}
